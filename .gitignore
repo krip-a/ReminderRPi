@@ -1,0 +1,15 @@
+#python virtual environment
+venv/
+.venv/
+
+#python cache
+__pycache__/
+*.__pycache__
+
+
+#Log files
+*.txt
+
+#OS junk
+.DS_Store
+Thumbs.db
